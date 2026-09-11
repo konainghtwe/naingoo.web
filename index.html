@@ -3,700 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naing Htwe Oo - Portfolio</title>
+    <title>Naing Htwe Oo — Software Architect & Technical Lead</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        /* Base Styles */
-        :root {
-            --primary: #2c3e50;
-            --secondary: #3498db;
-            --accent: #e74c3c;
-            --light: #ecf0f1;
-            --dark: #2c3e50;
-            --gray: #95a5a6;
-            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            --transition: all 0.3s ease;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: "Raleway", sans-serif;
-            font-optical-sizing: auto;
-            font-weight: 400;
-            font-style: normal;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9f9f9;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 15px;
-        }
-
-        section {
-            padding: 80px 0;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-            position: relative;
-        }
-
-        .section-title h2 {
-            font-size: 2.5rem;
-            color: var(--primary);
-            display: inline-block;
-            margin-bottom: 15px;
-        }
-
-        .section-title h2::after {
-            content: '';
-            position: absolute;
-            width: 70px;
-            height: 3px;
-            background: var(--secondary);
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background: var(--secondary);
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            text-decoration: none;
-            font-weight: 600;
-            transition: var(--transition);
-        }
-
-        .btn:hover {
-            background: #2980b9;
-            transform: translateY(-3px);
-            box-shadow: var(--shadow);
-        }
-
-        /* Header & Navigation */
-        header {
-            background: var(--primary);
-            color: white;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: var(--shadow);
-        }
-
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-        }
-
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-        }
-
-        .logo span {
-            color: var(--secondary);
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-
-        .nav-links li {
-            margin-left: 30px;
-        }
-
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover {
-            color: var(--secondary);
-        }
-
-        .menu-toggle {
-            display: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9)), url('header.jpg') center/cover no-repeat;
-            color: white;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            text-align: center;
-        }
-
-        .hero-content h1 {
-            font-size: 3.5rem;
-            margin-bottom: 20px;
-        }
-
-        .hero-content p {
-            font-size: 1.3rem;
-            max-width: 700px;
-            margin: 0 auto 30px;
-        }
-
-        .hero-btns {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 2px solid white;
-        }
-
-        .btn-outline:hover {
-            background: white;
-            color: var(--primary);
-        }
-
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .about-img {
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-        }
-
-        .about-img img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: var(--transition);
-        }
-
-        .about-img:hover img {
-            transform: scale(1.05);
-        }
-
-        .about-text h3 {
-            font-size: 1.8rem;
-            margin-bottom: 20px;
-            color: var(--primary);
-        }
-
-        .about-text p {
-            margin-bottom: 20px;
-        }
-
-        .about-stats {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin-top: 30px;
-        }
-
-        .stat {
-            text-align: center;
-            padding: 20px;
-            background: white;
-            border-radius: 5px;
-            box-shadow: var(--shadow);
-        }
-
-        .stat i {
-            font-size: 2rem;
-            color: var(--secondary);
-            margin-bottom: 10px;
-        }
-
-        .stat h4 {
-            font-size: 2rem;
-            color: var(--primary);
-        }
-
-        /* Skills Section */
-        .skills-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .skill-category {
-            background: white;
-            padding: 30px;
-            border-radius: 5px;
-            box-shadow: var(--shadow);
-        }
-
-        .skill-category h3 {
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .skill-category h3 i {
-            color: var(--secondary);
-        }
-
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .skill-tag {
-            background: var(--light);
-            padding: 8px 15px;
-            border-radius: 30px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: var(--transition);
-        }
-
-        .skill-tag:hover {
-            background: var(--secondary);
-            color: white;
-            transform: translateY(-3px);
-        }
-
-        /* Experience Section */
-        .timeline {
-            position: relative;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 50%;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background: var(--secondary);
-            transform: translateX(-50%);
-        }
-
-        .timeline-item {
-            margin-bottom: 50px;
-            position: relative;
-            width: 50%;
-            padding: 0 40px;
-        }
-
-        .timeline-item:nth-child(odd) {
-            left: 0;
-        }
-
-        .timeline-item:nth-child(even) {
-            left: 50%;
-        }
-
-        .timeline-content {
-            background: white;
-            padding: 30px;
-            border-radius: 5px;
-            box-shadow: var(--shadow);
-            position: relative;
-        }
-
-        .timeline-content::after {
-            content: '';
-            position: absolute;
-            top: 20px;
-            width: 20px;
-            height: 20px;
-            background: var(--secondary);
-            transform: rotate(45deg);
-        }
-
-        .timeline-item:nth-child(odd) .timeline-content::after {
-            right: -10px;
-        }
-
-        .timeline-item:nth-child(even) .timeline-content::after {
-            left: -10px;
-        }
-
-        .timeline-date {
-            display: inline-block;
-            background: var(--secondary);
-            color: white;
-            padding: 5px 15px;
-            border-radius: 30px;
-            font-size: 0.9rem;
-            margin-bottom: 15px;
-        }
-
-        .timeline-content h3 {
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-            color: var(--primary);
-        }
-
-        .timeline-content h4 {
-            font-size: 1rem;
-            color: var(--gray);
-            margin-bottom: 15px;
-            font-style: italic;
-        }
-
-        /* Projects Section */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-            gap: 30px;
-        }
-
-        .project-card {
-            background: white;
-            border-radius: 5px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            transition: var(--transition);
-        }
-
-        .project-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .project-img {
-            height: 200px;
-            overflow: hidden;
-        }
-
-        .project-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-
-        .project-card:hover .project-img img {
-            transform: scale(1.1);
-        }
-
-        .project-content {
-            padding: 20px;
-        }
-
-        .project-content h3 {
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-            color: var(--primary);
-        }
-
-        .project-content p {
-            margin-bottom: 15px;
-            color: var(--gray);
-        }
-
-        .project-tech {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 15px;
-        }
-
-        .project-tech span {
-            background: var(--light);
-            padding: 5px 10px;
-            border-radius: 3px;
-            font-size: 0.8rem;
-        }
-
-        .project-links {
-            display: flex;
-            gap: 10px;
-        }
-
-        .project-links a {
-            color: var(--secondary);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: var(--transition);
-        }
-
-        .project-links a:hover {
-            color: var(--primary);
-        }
-
-        /* Contact Section */
-        .contact-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 50px;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .contact-icon {
-            width: 50px;
-            height: 50px;
-            background: var(--secondary);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-        }
-
-        .contact-details h4 {
-            font-size: 1.1rem;
-            margin-bottom: 5px;
-            color: var(--primary);
-        }
-
-        .contact-form {
-            background: white;
-            padding: 30px;
-            border-radius: 5px;
-            box-shadow: var(--shadow);
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 500;
-        }
-
-        .form-control {
-            width: 100%;
-            padding: 12px 15px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            font-family: inherit;
-            transition: var(--transition);
-        }
-
-        .form-control:focus {
-            outline: none;
-            border-color: var(--secondary);
-        }
-
-        textarea.form-control {
-            min-height: 150px;
-            resize: vertical;
-        }
-
-        /* Footer */
-        footer {
-            background: var(--primary);
-            color: white;
-            padding: 50px 0 20px;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-bottom: 30px;
-        }
-
-        .footer-about h3,
-        .footer-links h3,
-        .footer-social h3 {
-            font-size: 1.3rem;
-            margin-bottom: 20px;
-            position: relative;
-            padding-bottom: 10px;
-        }
-
-        .footer-about h3::after,
-        .footer-links h3::after,
-        .footer-social h3::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: 0;
-            width: 50px;
-            height: 2px;
-            background: var(--secondary);
-        }
-
-        .footer-links ul {
-            list-style: none;
-        }
-
-        .footer-links li {
-            margin-bottom: 10px;
-        }
-
-        .footer-links a {
-            color: var(--light);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        .footer-links a:hover {
-            color: var(--secondary);
-            padding-left: 5px;
-        }
-
-        .social-icons {
-            display: flex;
-            gap: 15px;
-        }
-
-        .social-icons a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background: rgba(255, 255, 255, 0.1);
-            color: white;
-            border-radius: 50%;
-            transition: var(--transition);
-        }
-
-        .social-icons a:hover {
-            background: var(--secondary);
-            transform: translateY(-5px);
-        }
-
-        .copyright {
-            text-align: center;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            font-size: 0.9rem;
-            color: var(--light);
-        }
-
-        /* Responsive Styles */
-        @media (max-width: 992px) {
-            .about-content {
-                grid-template-columns: 1fr;
-            }
-
-            .timeline::before {
-                left: 30px;
-            }
-
-            .timeline-item {
-                width: 100%;
-                padding-left: 70px;
-                padding-right: 0;
-            }
-
-            .timeline-item:nth-child(even) {
-                left: 0;
-            }
-
-            .timeline-content::after {
-                left: -10px !important;
-                right: auto !important;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .menu-toggle {
-                display: block;
-            }
-
-            .nav-links {
-                position: fixed;
-                top: 70px;
-                left: -100%;
-                width: 100%;
-                height: calc(100vh - 70px);
-                background: var(--primary);
-                flex-direction: column;
-                align-items: center;
-                padding-top: 50px;
-                transition: var(--transition);
-            }
-
-            .nav-links.active {
-                left: 0;
-            }
-
-            .nav-links li {
-                margin: 15px 0;
-            }
-
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero-btns {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .about-stats {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <!-- Header & Navigation -->
-    <header>
+    <!-- Header -->
+    <header class="header" id="header">
         <div class="container">
             <nav class="navbar">
                 <div class="logo">Naing<span>HtweOo</span></div>
-                <div class="menu-toggle" id="menuToggle">
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
                     <i class="fas fa-bars"></i>
-                </div>
-                <ul class="nav-links" id="navLinks">
+                </button>
+                <ul class="nav-menu" id="navMenu">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
+                    <li><a href="#ai">AI Engineering</a></li>
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -705,56 +33,76 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero" id="home">
         <div class="container">
             <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-code"></i> Available for opportunities
+                </div>
                 <h1>Naing Htwe Oo</h1>
-                <p>Technical Team Lead | Software Architect | Senior Full Stack Developer</p>
-                <p>10+ years of experience in software development, team leadership, and technical consulting</p>
-                <div class="hero-btns">
-                    <a href="#projects" class="btn">View My Work</a>
-                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                <div class="hero-sub">Technical Team Lead · Software Architect · Full Stack</div>
+                <p class="hero-desc">
+                    11+ years crafting scalable systems, leading cross‑functional teams of 20+, and delivering 20+ projects across Java, cloud, mobile, and IoT.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">View Projects <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="number">11+</div>
+                        <div class="label">Years Experience</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="number">20+</div>
+                        <div class="label">Projects Delivered</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="number">20+</div>
+                        <div class="label">Team Members Led</div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- About -->
     <section id="about">
         <div class="container">
-            <div class="section-title">
-                <h2>About Me</h2>
+            <div class="section-header animate-on-scroll">
+                <h2>About me</h2>
             </div>
-            <div class="about-content">
-                <div class="about-img">
-                    <img src="myphoto.jpg"
-                        alt="Naing Htwe Oo">
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <img src="myphoto.jpg" alt="Naing Htwe Oo">
                 </div>
-                <div class="about-text">
+                <div class="about-text animate-on-scroll delay-1">
                     <h3>Experienced Software Developer & Technical Leader</h3>
-                    <p>Accomplished Software Developer and Technical Leader with over 10 years of experience
-                        specializing in Java-based ecosystems, full-stack development, and software architecture. Proven
-                        expertise in leading cross-functional teams of up to 20 members, delivering over 20 projects
-                        successfully, and designing scalable system architectures that improve performance by up to 40%.
+                    <p>
+                        Accomplished Software Developer and Technical Leader with over 11 years of experience specializing in Java-based ecosystems, full-stack development, and software architecture. Proven expertise in leading cross-functional teams of up to 20 members, delivering over 20 projects successfully, and designing scalable system architectures that improve performance by up to 40%.
                     </p>
-                    <p> Adept at mentoring developers, driving Agile methodologies, and aligning technical strategy with
-                        business objectives in remote and co-located settings.</p>
+                    <p>
+                        Experience in mobile positioning and location-tracking technologies, working with GNSS/GPS measurements, Kalman filtering, Low-Pass filtering, and Bluetooth Low Energy (BLE) to improve accuracy, stability, and reliability of mobile location data.
+                    </p>
+                    <p>
+                        Continuous learner embracing new challenges, with strong communication, collaboration, and mentoring skills. Passionate about solving complex problems, designing scalable systems, and growing as a Software Architect and technology leader.
+                    </p>
                     <div class="about-stats">
-                        <div class="stat">
+                        <div class="stat-card">
                             <i class="fas fa-briefcase"></i>
-                            <h4>10+</h4>
-                            <p>Years Experience</p>
+                            <div class="stat-number">11+</div>
+                            <div class="stat-label">Years</div>
                         </div>
-                        <div class="stat">
+                        <div class="stat-card">
                             <i class="fas fa-project-diagram"></i>
-                            <h4>20+</h4>
-                            <p>Projects Completed</p>
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Projects</div>
                         </div>
-                        <div class="stat">
+                        <div class="stat-card">
                             <i class="fas fa-users"></i>
-                            <h4>20</h4>
-                            <p>Team Members Led</p>
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Team size</div>
                         </div>
                     </div>
                 </div>
@@ -762,76 +110,74 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Skills -->
     <section id="skills">
         <div class="container">
-            <div class="section-title">
+            <div class="section-header animate-on-scroll">
                 <h2>Technical Skills</h2>
             </div>
-            <div class="skills-container">
-                <div class="skill-category">
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll delay-1">
                     <h3><i class="fas fa-code"></i> Languages</h3>
-                    <div class="skill-list">
+                    <div class="skill-tags">
                         <span class="skill-tag">Java</span>
                         <span class="skill-tag">Kotlin</span>
-                        <span class="skill-tag">JavaScript</span>
                         <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
                         <span class="skill-tag">PHP</span>
                         <span class="skill-tag">Python</span>
                         <span class="skill-tag">SQL</span>
                         <span class="skill-tag">PLSQL</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
-                    <div class="skill-list">
+                <div class="skill-card animate-on-scroll delay-2">
+                    <h3><i class="fas fa-layer-group"></i> Backend</h3>
+                    <div class="skill-tags">
                         <span class="skill-tag">Spring Boot</span>
                         <span class="skill-tag">Spring</span>
                         <span class="skill-tag">Hibernate</span>
                         <span class="skill-tag">JPA</span>
-                        <span class="skill-tag">JSF</span>
                         <span class="skill-tag">JSP/Servlet</span>
-                        <span class="skill-tag">Ionic</span>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll delay-3">
+                    <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+                    <div class="skill-tags">
                         <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">Ionic</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">SCSS</span>
                     </div>
                 </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Android SDK</span>
-                        <span class="skill-tag">iOS SDK</span>
+                <div class="skill-card animate-on-scroll delay-4">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Android</span>
+                        <span class="skill-tag">iOS</span>
+                        <span class="skill-tag">KMP</span>
+                        <span class="skill-tag">Kotlin</span>
                         <span class="skill-tag">MVVM</span>
-                        <span class="skill-tag">Gradle</span>
-                        <span class="skill-tag">Maven</span>
                     </div>
                 </div>
-                <div class="skill-category">
+                <div class="skill-card animate-on-scroll delay-5">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MSSQL</span>
+                        <span class="skill-tag">Oracle</span>
+                    </div>
+                </div>
+                <div class="skill-card animate-on-scroll delay-6">
                     <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Microsoft Azure</span>
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">Linode</span>
-                        <span class="skill-tag">Dreamhost</span>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Azure</span>
+                        <span class="skill-tag">DigitalOcean</span>
                         <span class="skill-tag">Firebase</span>
                         <span class="skill-tag">Supabase</span>
                         <span class="skill-tag">Git</span>
                         <span class="skill-tag">CI/CD</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Databases</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">Microsoft SQL Server</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> Tools & Methods</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Agile</span>
-                        <span class="skill-tag">Scrum</span>
-                        <span class="skill-tag">Kanban</span>
                         <span class="skill-tag">Jira</span>
                     </div>
                 </div>
@@ -839,187 +185,259 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience">
+    <!-- AI Engineering -->
+    <section id="ai">
         <div class="container">
-            <div class="section-title">
-                <h2>Work Experience</h2>
+            <div class="section-header animate-on-scroll">
+                <h2>AI Engineering</h2>
             </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 - 2025</span>
-                        <h3>Technical Consultant</h3>
-                        <h4><b>Remote</b></h4>
-                        <h4>Management & Business Care</h4>
-                        <p>Designed and implemented system architectures for high-scale products, boosting performance
-                            by 40%. Led a cross-functional team of 15 developers across multiple time zones.</p>
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll delay-1">
+                    <h3><i class="fas fa-server"></i> Private AI Engine</h3>
+                    <p>Developing and running a private AI engine server for local, controllable, and privacy-focused language model applications.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Ollama</span>
+                        <span class="skill-tag">Self-Hosted</span>
+                        <span class="skill-tag">AI Server</span>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2019 - 2024</span>
-                        <h3>R&D Department Lead</h3>
-                        <h4><b>(2022 - 2023)WFH</b></h4>
-                        <p>Because of COVID-19</p>
-                        <h4>Management & Business Care</h4>
-                        <p>Led development teams to successfully complete projects using Web Java, Backend API, Mobile
-                            Ionic, Angular, System Analysis, and Cloud Infrastructure.</p>
+                <div class="skill-card animate-on-scroll delay-2">
+                    <h3><i class="fas fa-brain"></i> Local LLM Setup</h3>
+                    <p>Installing and configuring AI large language models locally, with an emphasis on practical experimentation and application integration.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LLM</span>
+                        <span class="skill-tag">Local AI</span>
+                        <span class="skill-tag">Model Integration</span>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2022-2023</span>
-                        <h3>Product Owner</h3>
-                        <h3>Remote</h3>
-                        <p>Because of COVID-19</p>
-                        <h4>Get All Myanmar Company Limited</h4>
-                        <p>Defined product roadmaps and maintained product specification documentation. Coordinated with
-                            international teams, ensuring roadmap delivery.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2017 - 2019</span>
-                        <h3>Co-founder & Instructor</h3>
-                        <h4>Data Insights Training Center</h4>
-                        <p>Designed lesson strategies, developed curriculum plans, and delivered lectures using advanced
-                            teaching techniques.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2018 - 2019</span>
-                        <h3>Senior Android Developer</h3>
-                        <h4>MyanCare Company Limited</h4>
-                        <p>Developed a telemedicine mobile application (Java, Kotlin & Android) using the MVVM
-                            architecture.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2015 - 2017</span>
-                        <h3>Technical Team Lead</h3>
-                        <h4>Tara Aung Company Limited</h4>
-                        <p>Developed a web and mobile application using Java technologies, integrating a custom
-                            NanoHTTPD embedded web server.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2013 - 2015</span>
-                        <h3>Instructor & Developer</h3>
-                        <h4>Prologic Training Center </h4>
-                        <p>Led teams, taught Java/Android/iOS, built web/mobile apps</p>
+                <div class="skill-card animate-on-scroll delay-3">
+                    <h3><i class="fas fa-project-diagram"></i> AI Chatbot Automation</h3>
+                    <p>Building an AI chatbot with n8n workflows to connect language models with automation, data processing, and useful services.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">n8n</span>
+                        <span class="skill-tag">Chatbot</span>
+                        <span class="skill-tag">Workflow Automation</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Work Experience</h2>
+            </div>
+            <div class="timeline">
+                <!-- Conmedic Oy -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026 Feb – 2026 August</span>
+                        <h3>Software Developer / Prototyper</h3>
+                        <div class="timeline-company">Conmedic Oy (Espoo) · WFH Part-Time</div>
+                        <p>Built Android and iOS applications using Kotlin Multiplatform. Improved location tracking accuracy using Bluetooth, GPS, and filtering algorithms. Designed application prototypes with Figma and managed code repositories in Bitbucket. Delivered mobile features based on project plans and business requirements.</p>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 – 2026</span>
+                        <h3>Location Tracking & Mobile Positioning Developer</h3>
+                        <div class="timeline-company">BLE / GPS Positioning · Remote</div>
+                        <p>Developed real-time location tracking and positioning solutions for Android and iOS applications. Worked with GPS satellite positioning and implemented Kalman filter and Low-Pass filter techniques to improve accuracy, stability, and reliability. Built BLE-based proximity and location solutions using Bluetooth advertising and device interaction on both mobile platforms. Integrated Firebase for monitoring and real-time data updates. Minulla on myös kokemusta GPS-satelliittipaikannuksesta ja reaaliaikaisesta sijainninseurannasta. Olen kehittänyt sijainninseurantaratkaisuja Android- ja iOS-sovelluksille sekä parantanut paikannuksen tarkkuutta Kalman-suodattimen ja alipäästösuodattimen avulla. Lisäksi olen työskennellyt BLE-teknologian kanssa ja kehittänyt Bluetooth-mainontaan perustuvia läheisyys- ja sijaintiratkaisuja Android- ja iOS-laitteille.</p>
+                    </div>
+                </div>
+                <!-- Management & Business Care (Consultant) -->
+                <div class="timeline-item animate-on-scroll delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 – 2025</span>
+                        <h3>Technical Consultant</h3>
+                        <div class="timeline-company">Management & Business Care · Remote Part-Time</div>
+                        <p>Directed software architecture and scalability initiatives for enterprise-level applications. Managed and mentored global development teams to achieve project and business goals. Improved development efficiency through CI/CD implementation and process optimization. Partnered with product, design, and QA teams to deliver high-quality user-centric solutions.</p>
+                    </div>
+                </div>
+                <!-- Management & Business Care (R&D Lead) -->
+                <div class="timeline-item animate-on-scroll delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019 – 2024</span>
+                        <h3>R&D Department Lead</h3>
+                        <div class="timeline-company">Management & Business Care · Full-Time (WFH 2022–2023)</div>
+                        <p>Headed R&D and led a team of 20+ engineers. Managed ERP development across web, mobile, backend, and database systems. Architectured cloud solutions on Microsoft Azure. Led system design, code quality, and technical governance. Drove SDLC execution and cross-functional collaboration. Mentored development teams and promoted engineering best practices. Implemented CI/CD and streamlined software delivery processes.</p>
+                    </div>
+                </div>
+                <!-- Get All Myanmar -->
+                <div class="timeline-item animate-on-scroll delay-3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 – 2023</span>
+                        <h3>Product Owner</h3>
+                        <div class="timeline-company">Get All Myanmar Company Limited · Remote Full-Time</div>
+                        <p>Led product strategy and operations for a digital services e-commerce platform. Owned product roadmap, requirements, and feature delivery. Drove market research and product expansion initiatives. Enhanced user experience and conversion performance through UI/UX improvements. Managed product lifecycle, analytics, and KPI-driven optimization. Coordinated global cross-functional teams to deliver business objectives.</p>
+                    </div>
+                </div>
+                <!-- MyanCare -->
+                <div class="timeline-item animate-on-scroll delay-4">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018 – 2019</span>
+                        <h3>Senior Android Developer</h3>
+                        <div class="timeline-company">MyanCare Company Limited · Full-Time</div>
+                        <p>Led end-to-end development of a telemedicine mobile application. Built appointment booking, authentication, notifications, and medical record features. Developed scalable Android solutions using Java, Kotlin, MVVM, Firebase, and SQLite. Migrated legacy code from Java to Kotlin to improve maintainability and performance. Coordinated with cross-functional teams and managed app deployment through Google Play Console.</p>
+                    </div>
+                </div>
+                <!-- Data Insights -->
+                <div class="timeline-item animate-on-scroll delay-5">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2017 – 2019</span>
+                        <h3>Co-founder & Instructor</h3>
+                        <div class="timeline-company">Data Insights Training Center · Full-Time</div>
+                        <p>Co-founded and managed a professional IT training institute. Led curriculum design and technical training programs. Delivered practical software development and programming courses. Mentored students on real-world projects and career development. Built internal software systems to streamline training operations. Ensured course quality and alignment with industry best practices.</p>
+                    </div>
+                </div>
+                <!-- Tara Aung -->
+                <div class="timeline-item animate-on-scroll delay-6">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2015 – 2017</span>
+                        <h3>Technical Team Lead</h3>
+                        <div class="timeline-company">Tara Aung Company Limited · Full-Time</div>
+                        <p>Led end-to-end development of web and mobile applications. Developed real-time communication and business management platforms serving diverse user needs. Designed scalable architectures using Java, MVP, Firebase, SQLite, and Android technologies. Enhanced software quality through automated testing, code reviews, and engineering best practices. Guided development teams and coordinated cross-functional stakeholders to ensure successful project delivery.</p>
+                    </div>
+                </div>
+                <!-- Prologic -->
+                <div class="timeline-item animate-on-scroll delay-7">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2013 – 2015</span>
+                        <h3>Instructor & Developer</h3>
+                        <div class="timeline-company">Prologic Training Center · Full-Time</div>
+                        <p>Trained and mentored students in Java, Android, iOS, and Java EE development. Delivered hands-on workshops on enterprise and web technologies. Designed industry-focused curriculum and practical learning programs. Guided students through real-world software development projects. Developed educational web and mobile applications. Provided technical mentoring, code reviews, and project support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
     <section id="projects">
         <div class="container">
-            <div class="section-title">
-                <h2>Featured Projects</h2>
+            <div class="section-header animate-on-scroll">
+                <h2>Some Sample Projects</h2>
             </div>
             <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Project 1">
+                <!-- Project 1 -->
+                <div class="project-card animate-on-scroll delay-1">
+                    <div class="project-thumb">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-Commerce Platform">
                     </div>
-                    <div class="project-content">
+                    <div class="project-info">
                         <h3>E-Commerce Platform</h3>
-                        <p>A full-stack e-commerce solution with payment integration, inventory management, and customer
-                            analytics.</p>
+                        <p>Full-stack e-commerce solution with payment integration, inventory management, and customer analytics.</p>
                         <div class="project-tech">
-                            <span>Java</span>
-                            <span>Spring Boot</span>
-                            <span>Angular</span>
-                            <span>MongoDB</span>
+                            <span>Java</span><span>Spring Boot</span><span>Angular</span><span>MongoDB</span>
                         </div>
                         <div class="project-links">
                             <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                            <a href="#"><i class="fab fa-github"></i> Source Code</a>
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="https://myancare.org/_next/static/media/telehealth.58bbac3f.webp"
-                            alt="Telemedicine Myancare">
+                <!-- Project 2 -->
+                <div class="project-card animate-on-scroll delay-2">
+                    <div class="project-thumb">
+                        <img src="https://myancare.org/_next/static/media/telehealth.58bbac3f.webp" alt="Telemedicine">
                     </div>
-                    <div class="project-content">
+                    <div class="project-info">
                         <h3>Telemedicine Mobile App</h3>
-                        <p>A healthcare application connecting patients with doctors for remote consultations and
-                            prescription management.</p>
+                        <p>Healthcare application connecting patients with doctors for remote consultations and prescription management.</p>
                         <div class="project-tech">
-                            <span>Kotlin</span>
-                            <span>Android SDK</span>
-                            <span>MVVM</span>
-                            <span>Firebase</span>
+                            <span>Kotlin</span><span>Android SDK</span><span>MVVM</span><span>Firebase</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.myancare&hl=en&pli=1"><i
-                                    class="fab fa-google-play"></i> Play Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.myancare&hl=en&pli=1"><i class="fab fa-google-play"></i> Play Store</a>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="https://htootravels.com/img/airplane.png" alt="Airline Ticketing System">
+                <!-- Project 3 -->
+                <div class="project-card animate-on-scroll delay-3">
+                    <div class="project-thumb">
+                        <img src="https://htootravels.com/img/airplane.png" alt="Airline Ticketing">
                     </div>
-                    <div class="project-content">
+                    <div class="project-info">
                         <h3>Airline Ticketing System</h3>
-                        <p>A comprehensive booking platform for flight reservations and ticket management with real-time
-                            availability.</p>
+                        <p>Comprehensive booking platform for flight reservations and ticket management with real-time availability.</p>
                         <div class="project-tech">
-                            <span>PHP</span>
-                            <span>MySQL</span>
-                            <span>DreamHost</span>
+                            <span>PHP</span><span>MySQL</span><span>DreamHost</span>
                         </div>
                         <div class="project-links">
-                            <a href="htootravels.com"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://htootravels.com"><i class="fas fa-external-link-alt"></i> Live Demo</a>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="https://scontent.fbkk29-6.fna.fbcdn.net/v/t39.30808-6/545632882_1200216652128126_1476269429170203622_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M6E0grPsvfUQ7kNvwGPH-22&_nc_oc=AdlfKX6VudZb-q870mAxPqyFs2CdFGX2Jk5dfnDx96kpBmfcdGcVIYNpHHfTgzw4grY&_nc_zt=23&_nc_ht=scontent.fbkk29-6.fna&_nc_gid=tGXnAfVmH1nQDe5QDLo5pA&oh=00_AfacsWjRNk6grZ6uMu2tAW1dFcrg0ARRmrCovdOjfT-AJg&oe=68D75003"
-                            alt="Reward Application">
+                <!-- Project 4 -->
+                <div class="project-card animate-on-scroll delay-4">
+                    <div class="project-thumb">
+                        <img src="https://play-lh.googleusercontent.com/2TD4sq4AG6eTKTBk9IQDYFPZS5ozhVnKDPPMz2Yqrc3SdNmQ13YPhIg0nk6vxj3HgTq9z84WVKHYimDC5on8=w5120-h2880-rw" alt="Loyalty Reward System">
                     </div>
-                    <div class="project-content">
+                    <div class="project-info">
                         <h3>Loyalty Reward System</h3>
-                        <p>Privilege Member Application - Point Topup with QR, Point Used, Point History, Promotions,
-                            Shop Locations, Integrated with Accounting System.</p>
+                        <p>Privilege Member Application – Point Topup with QR, Point Used, History, Promotions, Shop Locations, integrated with Accounting System.</p>
                         <div class="project-tech">
-                            <span>SpringBoot</span>
-                            <span>MSSQL</span>
-                            <span>Ionic</span>
-                            <span>Angular</span>
+                            <span>SpringBoot</span><span>MSSQL</span><span>Ionic</span><span>Angular</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.mbccentre.technorewards"><i
-                                    class="fab fa-google-play"></i> Play Store</a>
-                            <a href="https://apps.apple.com/bn/app/technoland-rewards/id6444049301"><i
-                                    class="fab fa-app-store"></i> App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.mbccentre.technorewards"><i class="fab fa-google-play"></i> Play Store</a>
+                            <a href="https://apps.apple.com/bn/app/technoland-rewards/id6444049301"><i class="fab fa-app-store"></i> App Store</a>
                         </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <img src="https://nainghtweoo.web.app/assets/img/portfolio/pocketmiclogo.png"
-                            alt="PocketMic Application">
+                <!-- Project 5 -->
+                <div class="project-card animate-on-scroll delay-5">
+                    <div class="project-thumb">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Member Application">
                     </div>
-                    <div class="project-content">
-                        <h3>PocketMic Android App</h3>
-                        <p>Turn your phone into a wireless microphone - speak through the app and output voice loudly
-                            through connected speakers.</p>
+                    <div class="project-info">
+                        <h3>Membership Applications</h3>
+                        <p>Cross-platform member app for Android and iOS, designed for membership management, account access, and member engagement features.</p>
                         <div class="project-tech">
-                            <span>Java</span>
-                            <span>Firebase</span>
-                            <span>Android SDK</span>
+                            <span>Ionic</span><span>Capacitor</span><span>Angular</span><span>Supabase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://play.google.com/store/apps/details?id=com.mbccentre.maaa.member"><i class="fab fa-google-play"></i> Play Store</a>
+                            <a href="https://apps.apple.com/us/app/maaa-membership/id6742909170"><i class="fab fa-app-store"></i> App Store</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card animate-on-scroll delay-6">
+                    <div class="project-thumb">
+                        <img src="./gpsfilteringwithble.png" alt="GPS and BLE Positioning Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>BLE Positioning & Location Tracking</h3>
+                        <p>Real-time mobile positioning solution for Android and iOS using GPS, BLE, Kalman filtering, Low-Pass filtering, and proximity-based tracking for accurate and stable location services.</p>
+                        <div class="project-tech">
+                            <span>Kotlin</span><span>KMP</span><span>Android</span><span>iOS</span><span>Firebase</span><span>BLE</span><span>GPS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll delay-7">
+                    <div class="project-thumb">
+                        <img src="https://nainghtweoo.web.app/assets/img/portfolio/pocketmiclogo.png" alt="PocketMic">
+                    </div>
+                    <div class="project-info">
+                        <h3>PocketMic Android App</h3>
+                        <p>Turn your phone into a wireless microphone – speak through the app and output voice loudly through connected speakers.</p>
+                        <div class="project-tech">
+                            <span>Java</span><span>Firebase</span><span>Android SDK</span>
                         </div>
                         <div class="project-links">
                             <a href="https://play.google.com/store/apps/details?id=com.nainghtweoo.pocketmic"><i class="fab fa-google-play"></i> Play Store</a>
@@ -1030,70 +448,69 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section id="contact">
         <div class="container">
-            <div class="section-title">
-                <h2>Get In Touch</h2>
+            <div class="section-header animate-on-scroll">
+                <h2>Get in Touch</h2>
             </div>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll delay-1">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-detail">
                             <h4>Email</h4>
                             <p>nainghtweoo.mm@gmail.com</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-details">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-detail">
                             <h4>Phone</h4>
                             <p>+95 09400020363</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-pin"></i></div>
+                        <div class="contact-detail">
                             <h4>Location</h4>
                             <p>Myanmar</p>
                         </div>
                     </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-globe"></i>
-                        </div>
-                        <div class="contact-details">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <div class="contact-detail">
                             <h4>Website</h4>
                             <p>https://nainghtweoo.web.app</p>
                         </div>
                     </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-language"></i></div>
+                        <div class="contact-detail">
+                            <h4>Languages</h4>
+                            <p><span class="lang-badge">Burmese: Native</span> <span class="lang-badge">English: Intermediate</span> <span class="lang-badge">Finnish: A2.1</span></p>
+                        </div>
+                    </div>
                 </div>
-                <div class="contact-form">
+                <div class="contact-form animate-on-scroll delay-2">
                     <form id="contactForm">
                         <div class="form-group">
                             <label for="name">Your Name</label>
-                            <input type="text" id="name" class="form-control" required>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
-                            <label for="email">Your Email</label>
-                            <input type="email" id="email" class="form-control" required>
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
                         </div>
                         <div class="form-group">
                             <label for="subject">Subject</label>
-                            <input type="text" id="subject" class="form-control" required>
+                            <input type="text" id="subject" class="form-control" placeholder="Project inquiry" required>
                         </div>
                         <div class="form-group">
-                            <label for="message">Your Message</label>
-                            <textarea id="message" class="form-control" required></textarea>
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Tell me about your project..." required></textarea>
                         </div>
-                        <button type="submit" class="btn">Send Message</button>
+                        <button type="submit" class="btn" style="width:100%;">Send Message <i class="fas fa-paper-plane"></i></button>
                     </form>
                 </div>
             </div>
@@ -1101,96 +518,39 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-about">
-                    <h3>Naing Htwe Oo</h3>
-                    <p>Technical Team Lead and Software Architect with 10+ years of experience in delivering
-                        high-quality software solutions.</p>
+            <div class="footer-grid">
+                <div>
+                    <h4>Naing Htwe Oo</h4>
+                    <p>Technical Team Lead & Software Architect with 11+ years of experience delivering high-quality software solutions.</p>
                 </div>
-                <div class="footer-links">
-                    <h3>Quick Links</h3>
-                    <ul>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
                         <li><a href="#home">Home</a></li>
                         <li><a href="#about">About</a></li>
                         <li><a href="#skills">Skills</a></li>
                         <li><a href="#experience">Experience</a></li>
                         <li><a href="#projects">Projects</a></li>
-                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-social">
-                    <h3>Connect With Me</h3>
-                    <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/nainghtweoo/" target="_blank"><i
-                                class="fab fa-linkedin-in"></i></a>
-                        <a href="https://github.com/konainghtwe" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://nainghtweoo.web.app" target="_blank"><i class="fas fa-globe"></i></a>
-                        <a href="mailto:nainghtweoo.mm@gmail.com"><i class="fas fa-envelope"></i></a>
+                <div>
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/nainghtweoo/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/konainghtwe" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://nainghtweoo.web.app" target="_blank" aria-label="Website"><i class="fas fa-globe"></i></a>
+                        <a href="mailto:nainghtweoo.mm@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 Naing Htwe Oo. All Rights Reserved.</p>
+                &copy; 2025 Naing Htwe Oo. All rights reserved.
             </div>
         </div>
     </footer>
 
-    <script>
-        // Mobile Menu Toggle
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-
-        menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-
-        // Close mobile menu when clicking on a link
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-            });
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 70,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-
-        // Contact Form Submission
-        const contactForm = document.getElementById('contactForm');
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-            alert('Thank you for your message! I will get back to you soon.');
-            contactForm.reset();
-        });
-
-        // Add scroll effect to navbar
-        window.addEventListener('scroll', function () {
-            const header = document.querySelector('header');
-            if (window.scrollY > 100) {
-                header.style.background = 'rgba(44, 62, 80, 0.95)';
-                header.style.backdropFilter = 'blur(10px)';
-            } else {
-                header.style.background = 'var(--primary)';
-                header.style.backdropFilter = 'none';
-            }
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
-
 </html>
